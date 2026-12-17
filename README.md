@@ -1,116 +1,52 @@
-<p align="center"><img src="public/favicon.svg" width="92" alt="BloopWorld smiling star mark"></p>
+<p align="center"><a href="https://bloopworld.pages.dev/"><img src="public/favicon.svg" width="76" alt="BloopWorld"></a></p>
 <h1 align="center">BloopWorld</h1>
-<p align="center">A tiny island full of useful tools.</p>
-<p align="center">
-  <img alt="React" src="https://img.shields.io/badge/React-19-20232a?logo=react&logoColor=61DAFB">
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white">
-  <img alt="Vite" src="https://img.shields.io/badge/Vite-7-646CFF?logo=vite&logoColor=white">
-  <img alt="Three.js" src="https://img.shields.io/badge/Three.js-3D-000000?logo=threedotjs">
-  <img alt="Private by design" src="https://img.shields.io/badge/Files-local%20to%20your%20browser-168C78">
-</p>
+<p align="center">You came to merge two PDFs. The post office is just across the bridge.</p>
+<p align="center"><strong><a href="https://bloopworld.pages.dev/">Take the taxi for a spin ?</a></strong> &nbsp; ? &nbsp; <a href="https://bloopworld.pages.dev/tools/">Go straight to all 31 tools</a></p>
 
-<p align="center"><strong><a href="https://bloopworld.pages.dev/">Drive around BloopWorld</a> · <a href="https://bloopworld.pages.dev/tools/">Open all 31 tools</a></strong></p>
+[![BloopWorld?s six workshops, two bridges and yellow taxi on a miniature island](screenshots/hunt.png)](https://bloopworld.pages.dev/)
 
-BloopWorld is a playful browser toolbox set on a hand-built miniature island. Drive between six workshops, or open any tool directly. PDF, image and text processing happens on your device.
+I wanted the little jobs I do between other things to be a bit more fun. So I put the image tools in a giant camera, gave the text tools a caf?, and built a road between them.
 
-## See BloopWorld
+Drive with **WASD** or the **arrow keys**, or click a building to step inside. On your phone, tap a shop.
 
-<p align="center"><img src="screenshots/hunt.png" alt="Desktop view of the colorful BloopWorld island, six workshops and a small yellow taxi" width="960"></p>
-<p align="center"><em>Explore the island by taxi or choose a workshop.</em></p>
+<table>
+<tr>
+<td width="73%"><a href="https://bloopworld.pages.dev/tools/"><img src="screenshots/toolbox-drop.png" alt="All Tools, with search, favorites and Magic Drop"></a></td>
+<td rowspan="2" width="27%"><a href="https://bloopworld.pages.dev/"><img src="screenshots/hunt-mobile.png" alt="The island and Bloop Hunt on a phone"></a></td>
+</tr>
+<tr>
+<td><a href="https://bloopworld.pages.dev/tools/palette/"><img width="49%" src="screenshots/palette.png" alt="Five lockable swatches in the palette generator"></a>
+<a href="https://bloopworld.pages.dev/tools/crop-image/"><img width="49%" src="screenshots/crop.png" alt="Cropping a spiral pattern in Image Studio"></a></td>
+</tr>
+</table>
 
-<p align="center"><img src="screenshots/toolbox-drop.png" alt="All Tools dashboard showing category navigation and Magic Drop" width="960"></p>
-<p align="center"><em>Search, filter and open tools directly. Drop a file to find a matching tool.</em></p>
+**Magic Drop** is the shortcut. Drop a PDF, image or text file onto the island or toolbox. Pick a suggested tool and your file is already there.
 
-<p align="center"><img src="screenshots/toolbox-drop-mobile.png" alt="BloopWorld tools dashboard on a mobile viewport" width="390"></p>
-<p align="center"><img src="screenshots/hunt-mobile.png" alt="BloopWorld island on a mobile viewport" width="390"></p>
+**Bloop Hunt** is the detour. Find all five smiling coins to turn the taxi mint green.
 
-<details>
-<summary>PDF and image tools</summary>
-<p align="center"><img src="screenshots/crop.png" alt="Image Studio crop tool with interactive crop preview" width="800"></p>
-<p align="center"><img src="screenshots/compare.png" alt="Text comparison utility with highlighted differences" width="800"></p>
-</details>
+## Where to go
 
-<details>
-<summary>Bloop Hunt and Magic Drop</summary>
-<p align="center"><img src="screenshots/hunt-reward.png" alt="Island after collecting all five Bloop Hunt coins and unlocking the mint taxi" width="800"></p>
-<p align="center"><img src="screenshots/magic-drop.png" alt="Magic Drop with a locally selected file and matching tool suggestions" width="800"></p>
-</details>
-
-## The six workshops
-
-| Workshop | Tools |
+| Stop | Pick a tool |
 | --- | --- |
-| **PDF Post Office** | Merge PDF, Split PDF, Rotate PDF, Compress PDF, Images to PDF, PDF to images |
-| **Image Studio** | Compress image, Resize image, Crop image, Convert image, Image to Base64 |
-| **Developer Arcade** | JSON formatter, Base64 text, UUID, URL encoder, Unix timestamp |
-| **Text Cafe** | Word counter, Case converter, Lorem Ipsum, Duplicate lines, Text comparison |
-| **Design Workshop** | Color palette, Color converter, CSS gradient, CSS box shadow, Contrast checker |
-| **Magic Factory** | QR code, Password generator, Random number, Spin the wheel, Name picker |
+| **PDF Post Office** | [Merge](https://bloopworld.pages.dev/tools/merge-pdf/) ? [Split](https://bloopworld.pages.dev/tools/split-pdf/) ? [Rotate](https://bloopworld.pages.dev/tools/rotate-pdf/) ? [Compress](https://bloopworld.pages.dev/tools/compress-pdf/) ? [Images to PDF](https://bloopworld.pages.dev/tools/images-pdf/) ? [PDF to images](https://bloopworld.pages.dev/tools/pdf-images/) |
+| **Image Studio** | [Compress](https://bloopworld.pages.dev/tools/compress-image/) ? [Resize](https://bloopworld.pages.dev/tools/resize-image/) ? [Crop](https://bloopworld.pages.dev/tools/crop-image/) ? [Convert](https://bloopworld.pages.dev/tools/convert-image/) ? [Image to Base64](https://bloopworld.pages.dev/tools/base64/) |
+| **Developer Arcade** | [JSON studio](https://bloopworld.pages.dev/tools/json/) ? [Base64 text](https://bloopworld.pages.dev/tools/base64-text/) ? [UUIDs](https://bloopworld.pages.dev/tools/uuid/) ? [URL encoding](https://bloopworld.pages.dev/tools/url/) ? [Unix time](https://bloopworld.pages.dev/tools/timestamp/) |
+| **Text Cafe** | [Word count](https://bloopworld.pages.dev/tools/counter/) ? [Change case](https://bloopworld.pages.dev/tools/case/) ? [Lorem ipsum](https://bloopworld.pages.dev/tools/lorem/) ? [Remove duplicate lines](https://bloopworld.pages.dev/tools/dedupe/) ? [Compare text](https://bloopworld.pages.dev/tools/compare/) |
+| **Design Workshop** | [Palettes](https://bloopworld.pages.dev/tools/palette/) ? [Color converter](https://bloopworld.pages.dev/tools/color/) ? [Gradients](https://bloopworld.pages.dev/tools/gradient/) ? [Box shadows](https://bloopworld.pages.dev/tools/shadow/) ? [Contrast](https://bloopworld.pages.dev/tools/contrast/) |
+| **Magic Factory** | [QR codes](https://bloopworld.pages.dev/tools/qr/) ? [Passwords](https://bloopworld.pages.dev/tools/password/) ? [Random numbers](https://bloopworld.pages.dev/tools/random/) ? [Spin the wheel](https://bloopworld.pages.dev/tools/wheel/) ? [Pick a name](https://bloopworld.pages.dev/tools/picker/) |
 
-The 3D island supports keyboard driving and touch navigation. Bloop Hunt hides five collectible coins and saves progress locally. Magic Drop recognizes supported files and opens a compatible tool with the selection ready.
+### Your files stay with you
 
-## Privacy and document limits
+Files are processed in your browser and never uploaded. [Privacy and credits](https://bloopworld.pages.dev/about/)
 
-Files are processed locally in the browser. BloopWorld does not upload file contents to an application server. Favorites, recent tool IDs and hunt progress are stored in browser local storage. Hosting still receives ordinary web requests. Review [About, privacy and credits](about/).
+Keep your original PDF. Compression turns pages into JPEGs, losing selectable text, links, forms and vector detail. The result can be larger. Rewriting a PDF can invalidate signatures. Password-protected PDFs aren?t supported.
 
-PDF compression rasterizes pages into JPEG images. It removes selectable text, links, forms and vector detail. Output may be larger than the input, and rewritten PDFs may lose digital signatures. Password-protected PDFs are unsupported. Keep the original document.
+### Built with
 
-## Technology
+![React](https://img.shields.io/badge/React-23304A?style=flat&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-23304A?style=flat&logo=typescript&logoColor=7FB8FF) ![Three.js](https://img.shields.io/badge/Three.js-23304A?style=flat&logo=threedotjs&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-23304A?style=flat&logo=vite&logoColor=C4A7FF) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-23304A?style=flat&logo=tailwindcss&logoColor=5EEAD4)
 
-React, TypeScript, Vite, Three.js, React Three Fiber, Zustand, Tailwind CSS, PDF.js, pdf-lib, JSZip, Canvas APIs and Web Crypto. The dashboard is available without WebGL. The island and heavy processors load on demand. Tools use browser APIs and local libraries without a backend or paid API.
+### Credits
 
-```text
-src/
-  world/       island, models, vehicle, collisions and collectibles
-  dashboard/   directory, tool navigation and Magic Drop
-  tools/       PDF, image, developer, text, design and magic utilities
-  components/  shared upload and result controls
-  workers/     local document processing
-public/
-  models/      redistributable GLB assets
-  licenses/    asset and software notices
-tests/         browser regression and performance checks
-```
+Kenney?s Car Kit and Nature Kit (CC0), optimized by Net Forge. Type by Fredoka (SIL OFL) and icons by Lucide. [Asset credits](ASSET_LICENSES.md) ? [Third-party notices](https://bloopworld.pages.dev/third-party.txt)
 
-## Run locally
-
-Use Node.js 20.20.2 and PowerShell from the repository root.
-
-```powershell
-npm ci
-npm run dev
-```
-
-Vite prints the local address, usually http://localhost:5173/.
-
-## Verify and build
-
-```powershell
-npm run build
-npm test
-```
-
-The browser regression tests use Chrome and Playwright. Install Chrome to run them. The build output is dist/.
-
-## Cloudflare Pages
-
-[BloopWorld](https://bloopworld.pages.dev/) runs on Cloudflare Pages using Direct Upload. The production branch is `main`. A Git push alone does not publish the site. From a clean checkout of the reviewed main branch, run these PowerShell commands. Stop if any step fails. The application uses Node 20.20.2 and npx runs Wrangler with Node 22.
-
-```powershell
-git switch main
-git pull --ff-only origin main
-npm ci
-$env:SITE_URL = 'https://bloopworld.pages.dev'
-npm run build
-npm test
-npx --yes --package=node@22 --package=wrangler@4.175.0 -- wrangler login
-npx --yes --package=node@22 --package=wrangler@4.175.0 -- wrangler pages deploy dist --project-name bloopworld --branch main
-```
-
-Only maintainers with Pages access can publish. Tests refresh screenshot files. Review those changes separately. The build generates canonical links, direct tool pages and the sitemap from `SITE_URL`. Leave it unset for local previews.
-
-## Credits and licensing
-
-Kenney Car Kit and Nature Kit models are CC0. Fredoka uses the SIL Open Font License. Lucide and other dependencies retain their respective licenses. See [ASSET_LICENSES.md](ASSET_LICENSES.md) and the notices in public/licenses/ and the production third-party.txt.
-
-No license is granted for the BloopWorld project as a whole. Third-party assets and libraries remain governed by their own licenses. Contact the repository owner before reusing original BloopWorld artwork or code.
+Third-party materials retain their licenses. No project-wide license is granted. Please ask before reusing original BloopWorld code or artwork.
