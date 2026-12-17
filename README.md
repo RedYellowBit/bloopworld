@@ -9,7 +9,7 @@
   <img alt="Private by design" src="https://img.shields.io/badge/Files-local%20to%20your%20browser-168C78">
 </p>
 
-> **Live demo:** Pending deployment.
+<p align="center"><strong><a href="https://bloopworld.pages.dev/">Drive around BloopWorld</a> · <a href="https://bloopworld.pages.dev/tools/">Open all 31 tools</a></strong></p>
 
 BloopWorld is a playful browser toolbox set on a hand-built miniature island. Drive between six workshops, or open any tool directly. PDF, image and text processing happens on your device.
 
@@ -94,7 +94,20 @@ The browser regression tests use Chrome and Playwright. Install Chrome to run th
 
 ## Cloudflare Pages
 
-Deployment is pending. Configure a Pages project named bloopworld with branch main, framework React (Vite), build command npm run build, output directory dist, and Node.js 20.20.2. Set PRODUCTION_BRANCH=main and SITE_URL to the chosen HTTPS pages.dev address or custom domain. The build creates direct utility pages and sitemap metadata for that origin. Leave SITE_URL unset on previews.
+[BloopWorld](https://bloopworld.pages.dev/) runs on Cloudflare Pages using Direct Upload. The production branch is `main`. A Git push alone does not publish the site. From a clean checkout of the reviewed main branch, run these PowerShell commands. Stop if any step fails. The application uses Node 20.20.2 and npx runs Wrangler with Node 22.
+
+```powershell
+git switch main
+git pull --ff-only origin main
+npm ci
+$env:SITE_URL = 'https://bloopworld.pages.dev'
+npm run build
+npm test
+npx --yes --package=node@22 --package=wrangler@4.175.0 -- wrangler login
+npx --yes --package=node@22 --package=wrangler@4.175.0 -- wrangler pages deploy dist --project-name bloopworld --branch main
+```
+
+Only maintainers with Pages access can publish. Tests refresh screenshot files. Review those changes separately. The build generates canonical links, direct tool pages and the sitemap from `SITE_URL`. Leave it unset for local previews.
 
 ## Credits and licensing
 
