@@ -14,7 +14,8 @@ const p = await browser.newPage({
   viewport: { width: 1100, height: 700 },
   reducedMotion: 'reduce',
 })
-p.setDefaultTimeout(15000)
+// Software WebGL on shared runners can delay both motion and dialog updates.
+p.setDefaultTimeout(process.env.CI ? 90000 : 15000)
 const errors = []
 p.on('pageerror', (e) => {
   errors.push(e.message)
@@ -33,11 +34,7 @@ p.on('request', (r) => {
 const $ = (s) => p.locator(s)
 const btn = (name) => p.getByRole('button', { name, exact: true })
 const snap = (name) => p.screenshot({ path: 'screenshots/' + name + '.png' })
-// The taxi advances by at most 50 ms per frame, even on software WebGL.
-const waitCount = (n) =>
-  btn('Bloop Hunt ' + n + ' of 5').waitFor({
-    timeout: process.env.CI && n === 1 ? 90000 : 15000,
-  })
+const waitCount = (n) => btn('Bloop Hunt ' + n + ' of 5').waitFor()
 const ready = async () => {
   await $('.hunt').waitFor()
   await p.waitForTimeout(800)
@@ -149,6 +146,8 @@ try {
     buffer: Buffer.from('A bright island'),
   }
   await drop([file, { ...file, name: 'second.pdf', mimeType: '' }])
+  await $('.magic .suggestions button, .magic [role=alert]').first().waitFor()
+  assert.equal(await $('.magic [role=alert]').count(), 0)
   await btn('Merge PDF').click()
   await $('.work li').nth(1).waitFor()
   assert.equal((await PDFDocument.load(await output())).getPageCount(), 2)
