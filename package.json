@@ -1,0 +1,49 @@
+{
+  "name": "bloopworld",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "test:tools": "node tests/tools.mjs",
+    "test:live": "node tests/live.mjs",
+    "test": "npm run test:release && npm run test:tools && npm run test:live && npm run test:signatures",
+    "test:release": "node tests/release.mjs",
+    "test:signatures": "node tests/signatures.mjs",
+    "measure:world": "node tests/measure-world.mjs",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource/fredoka": "^5.3.1",
+    "@react-three/fiber": "^9.4.0",
+    "diff": "^8.0.4",
+    "jszip": "^3.10.1",
+    "lucide-react": "^0.548.0",
+    "luxon": "^3.7.2",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^4.10.38",
+    "qrcode": "^1.5.4",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-easy-crop": "^5.5.7",
+    "three": "~0.180.0",
+    "zustand": "^5.0.8"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.0",
+    "@types/luxon": "^3.7.6",
+    "@types/node": "^20.19.43",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@types/three": "~0.180.0",
+    "@vitejs/plugin-react": "^5.0.4",
+    "jsqr": "^1.4.0",
+    "playwright-core": "^1.56.1",
+    "pngjs": "^7.0.0",
+    "tailwindcss": "^4.1.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.1.10"
+  }
+}
