@@ -1,13 +1,14 @@
 <p align="center"><a href="https://bloopworld.pages.dev/"><img src="public/favicon.svg" width="76" alt="BloopWorld"></a></p>
 <h1 align="center">BloopWorld</h1>
-<p align="center">You came to merge two PDFs. The post office is just across the bridge.</p>
-<p align="center"><strong><a href="https://bloopworld.pages.dev/">Take the taxi for a spin ?</a></strong> &nbsp; ? &nbsp; <a href="https://bloopworld.pages.dev/tools/">Go straight to all 31 tools</a></p>
+<p align="center"><strong>Everyday tools, reimagined as a little 3D world.</strong></p>
+<p align="center">Explore an interactive island filled with PDF, image, text, developer and design tools. Drive around, discover hidden collectibles, or jump straight into any of the 31 utilities.</p>
+<p align="center">Free to use. No accounts. No file uploads.</p>
 
-[![BloopWorld?s six workshops, two bridges and yellow taxi on a miniature island](screenshots/hunt.png)](https://bloopworld.pages.dev/)
+<p align="center"><strong><a href="https://bloopworld.pages.dev/">Explore BloopWorld</a></strong> &nbsp; | &nbsp; <a href="https://bloopworld.pages.dev/tools/">All 31 tools</a></p>
 
-I wanted the little jobs I do between other things to be a bit more fun. So I put the image tools in a giant camera, gave the text tools a caf?, and built a road between them.
+[![Six workshops and a yellow taxi on the BloopWorld island](screenshots/hunt.png)](https://bloopworld.pages.dev/)
 
-Drive with **WASD** or the **arrow keys**, or click a building to step inside. On your phone, tap a shop.
+Drive with **WASD** or the **arrow keys**, or tap a workshop to open its tools.
 
 <table>
 <tr>
@@ -20,26 +21,30 @@ Drive with **WASD** or the **arrow keys**, or click a building to step inside. O
 </tr>
 </table>
 
-**Magic Drop** is the shortcut. Drop a PDF, image or text file onto the island or toolbox. Pick a suggested tool and your file is already there.
+**Bloop Hunt**
 
-**Bloop Hunt** is the detour. Find all five smiling coins to turn the taxi mint green.
+Collect five smiling coins to unlock a mint green taxi.
 
-## Where to go
+**Magic Drop**
+
+Drop a PDF, image or text file and choose a matching tool. Your file is ready to use.
+
+## All 31 tools
 
 | Stop | Pick a tool |
 | --- | --- |
-| **PDF Post Office** | [Merge](https://bloopworld.pages.dev/tools/merge-pdf/) ? [Split](https://bloopworld.pages.dev/tools/split-pdf/) ? [Rotate](https://bloopworld.pages.dev/tools/rotate-pdf/) ? [Compress](https://bloopworld.pages.dev/tools/compress-pdf/) ? [Images to PDF](https://bloopworld.pages.dev/tools/images-pdf/) ? [PDF to images](https://bloopworld.pages.dev/tools/pdf-images/) |
-| **Image Studio** | [Compress](https://bloopworld.pages.dev/tools/compress-image/) ? [Resize](https://bloopworld.pages.dev/tools/resize-image/) ? [Crop](https://bloopworld.pages.dev/tools/crop-image/) ? [Convert](https://bloopworld.pages.dev/tools/convert-image/) ? [Image to Base64](https://bloopworld.pages.dev/tools/base64/) |
-| **Developer Arcade** | [JSON studio](https://bloopworld.pages.dev/tools/json/) ? [Base64 text](https://bloopworld.pages.dev/tools/base64-text/) ? [UUIDs](https://bloopworld.pages.dev/tools/uuid/) ? [URL encoding](https://bloopworld.pages.dev/tools/url/) ? [Unix time](https://bloopworld.pages.dev/tools/timestamp/) |
-| **Text Cafe** | [Word count](https://bloopworld.pages.dev/tools/counter/) ? [Change case](https://bloopworld.pages.dev/tools/case/) ? [Lorem ipsum](https://bloopworld.pages.dev/tools/lorem/) ? [Remove duplicate lines](https://bloopworld.pages.dev/tools/dedupe/) ? [Compare text](https://bloopworld.pages.dev/tools/compare/) |
-| **Design Workshop** | [Palettes](https://bloopworld.pages.dev/tools/palette/) ? [Color converter](https://bloopworld.pages.dev/tools/color/) ? [Gradients](https://bloopworld.pages.dev/tools/gradient/) ? [Box shadows](https://bloopworld.pages.dev/tools/shadow/) ? [Contrast](https://bloopworld.pages.dev/tools/contrast/) |
-| **Magic Factory** | [QR codes](https://bloopworld.pages.dev/tools/qr/) ? [Passwords](https://bloopworld.pages.dev/tools/password/) ? [Random numbers](https://bloopworld.pages.dev/tools/random/) ? [Spin the wheel](https://bloopworld.pages.dev/tools/wheel/) ? [Pick a name](https://bloopworld.pages.dev/tools/picker/) |
+| **PDF Post Office** | [Merge](https://bloopworld.pages.dev/tools/merge-pdf/), [Split](https://bloopworld.pages.dev/tools/split-pdf/), [Rotate](https://bloopworld.pages.dev/tools/rotate-pdf/), [Compress](https://bloopworld.pages.dev/tools/compress-pdf/), [Images to PDF](https://bloopworld.pages.dev/tools/images-pdf/), [PDF to images](https://bloopworld.pages.dev/tools/pdf-images/) |
+| **Image Studio** | [Compress](https://bloopworld.pages.dev/tools/compress-image/), [Resize](https://bloopworld.pages.dev/tools/resize-image/), [Crop](https://bloopworld.pages.dev/tools/crop-image/), [Convert](https://bloopworld.pages.dev/tools/convert-image/), [Image to Base64](https://bloopworld.pages.dev/tools/base64/) |
+| **Developer Arcade** | [JSON studio](https://bloopworld.pages.dev/tools/json/), [Base64 text](https://bloopworld.pages.dev/tools/base64-text/), [UUIDs](https://bloopworld.pages.dev/tools/uuid/), [URL encoding](https://bloopworld.pages.dev/tools/url/), [Unix time](https://bloopworld.pages.dev/tools/timestamp/) |
+| **Text Cafe** | [Word count](https://bloopworld.pages.dev/tools/counter/), [Change case](https://bloopworld.pages.dev/tools/case/), [Lorem ipsum](https://bloopworld.pages.dev/tools/lorem/), [Remove duplicate lines](https://bloopworld.pages.dev/tools/dedupe/), [Compare text](https://bloopworld.pages.dev/tools/compare/) |
+| **Design Workshop** | [Palettes](https://bloopworld.pages.dev/tools/palette/), [Color converter](https://bloopworld.pages.dev/tools/color/), [Gradients](https://bloopworld.pages.dev/tools/gradient/), [Box shadows](https://bloopworld.pages.dev/tools/shadow/), [Contrast](https://bloopworld.pages.dev/tools/contrast/) |
+| **Magic Factory** | [QR codes](https://bloopworld.pages.dev/tools/qr/), [Passwords](https://bloopworld.pages.dev/tools/password/), [Random numbers](https://bloopworld.pages.dev/tools/random/), [Spin the wheel](https://bloopworld.pages.dev/tools/wheel/), [Pick a name](https://bloopworld.pages.dev/tools/picker/) |
 
 ### Your files stay with you
 
 Files are processed in your browser and never uploaded. [Privacy and credits](https://bloopworld.pages.dev/about/)
 
-Keep your original PDF. Compression turns pages into JPEGs, losing selectable text, links, forms and vector detail. The result can be larger. Rewriting a PDF can invalidate signatures. Password-protected PDFs aren?t supported.
+Keep your original PDF. Compression turns pages into JPEGs, losing selectable text, links, forms and vector detail. The result can be larger. Rewriting a PDF can invalidate signatures. Password-protected PDFs are not supported.
 
 ### Built with
 
@@ -47,6 +52,6 @@ Keep your original PDF. Compression turns pages into JPEGs, losing selectable te
 
 ### Credits
 
-Kenney?s Car Kit and Nature Kit (CC0), optimized by Net Forge. Type by Fredoka (SIL OFL) and icons by Lucide. [Asset credits](ASSET_LICENSES.md) ? [Third-party notices](https://bloopworld.pages.dev/third-party.txt)
+Kenney's Car Kit and Nature Kit (CC0), optimized by Net Forge. Type by Fredoka (SIL OFL) and icons by Lucide. [Asset credits](ASSET_LICENSES.md) | [Third-party notices](https://bloopworld.pages.dev/third-party.txt)
 
 Third-party materials retain their licenses. No project-wide license is granted. Please ask before reusing original BloopWorld code or artwork.
