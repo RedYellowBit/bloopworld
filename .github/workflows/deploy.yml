@@ -51,11 +51,15 @@ jobs:
         run: |
           # The metadata generator accepts an origin without a trailing slash.
           SITE_URL="${SITE_URL%/}" npm run build
-      - name: Configure Chrome and run browser regressions
+      - name: Configure Chrome
         run: |
           google-chrome --version
           ./node_modules/.bin/playwright-core install-deps chromium
-          SITE_URL="${SITE_URL%/}" npm test
+          echo "SITE_URL=${SITE_URL%/}" >> "$GITHUB_ENV"
+      - run: npm run test:release
+      - run: npm run test:tools
+      - run: npm run test:live
+      - run: npm run test:signatures
       - name: Scan the exact static site for publication
         run: |
           set -euo pipefail

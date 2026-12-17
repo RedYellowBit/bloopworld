@@ -33,7 +33,11 @@ p.on('request', (r) => {
 const $ = (s) => p.locator(s)
 const btn = (name) => p.getByRole('button', { name, exact: true })
 const snap = (name) => p.screenshot({ path: 'screenshots/' + name + '.png' })
-const waitCount = (n) => btn('Bloop Hunt ' + n + ' of 5').waitFor()
+// The taxi advances by at most 50 ms per frame, even on software WebGL.
+const waitCount = (n) =>
+  btn('Bloop Hunt ' + n + ' of 5').waitFor({
+    timeout: process.env.CI && n === 1 ? 90000 : 15000,
+  })
 const ready = async () => {
   await $('.hunt').waitFor()
   await p.waitForTimeout(800)
@@ -84,7 +88,9 @@ try {
   await waitCount(1)
   await p.keyboard.up('w')
   await p.keyboard.press('r')
-  await p.waitForTimeout(500)
+  await p.evaluate(() => new Promise((resolve) =>
+    requestAnimationFrame(() => requestAnimationFrame(resolve)),
+  ))
   for (const [i, [x, z]] of [
     [-6.3, -1],
     [-11.3, 5.85],
