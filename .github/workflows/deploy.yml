@@ -55,7 +55,7 @@ jobs:
         run: |
           google-chrome --version
           ./node_modules/.bin/playwright-core install-deps chromium
-          npm test
+          SITE_URL="${SITE_URL%/}" npm test
       - name: Scan the exact static site for publication
         run: |
           set -euo pipefail
